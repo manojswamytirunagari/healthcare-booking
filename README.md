@@ -1,46 +1,77 @@
-# Getting Started with Create React App
+Healthcare Appointment Booking System – README
+Project Overview
+This project is a responsive Healthcare Appointment Booking Interface built using React with TypeScript and Tailwind CSS. The application allows users to browse available doctors, book appointments based on selected date and time, and manage bookings effectively.
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+It includes essential features like real-time conflict prevention, booking confirmation, cancellation with confirmation modal, filtering, sorting, pagination, dark mode toggle, and appointment export to CSV. This project was developed as part of a frontend assignment to demonstrate practical skills in building an interactive web interface.
 
-## Available Scripts
+Deployment
+The project is deployed using Vercel for demonstration and testing purposes.
 
-In the project directory, you can run:
+You can access the live application at:
 
-### `npm start`
+https://healthcare-booking-omega.vercel.app/
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Features
+Doctor listing with specialization, availability, and time slots.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Real-time search and sort of doctors by name or specialization.
 
-### `npm test`
+Responsive booking form with input validation.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Prevents booking if a doctor is already booked at the selected date and time.
 
-### `npm run build`
+View, edit, or cancel existing appointments.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Confirmation modal before cancellation.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Dark mode toggle across the application.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Pagination for doctor listings and appointments.
 
-### `npm run eject`
+Export appointments list to CSV.
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Local storage persistence of appointments and dark mode state.
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Technologies Used
+React with TypeScript
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Tailwind CSS
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+HTML5 and modern JavaScript (ES6+)
 
-## Learn More
+LocalStorage for persistent client-side state management
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+How to Run Locally
+Ensure Node.js and npm are installed on your machine.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Clone the repository from GitHub.
+
+Navigate into the project folder.
+
+Run npm install to install dependencies.
+
+Run npm run dev or npm start to start the development server.
+
+Open the browser and visit http://localhost:5173 (or the port shown in your terminal).
+
+Deployment
+The project is deployed using Vercel for demonstration and testing purposes. The deployed application can be accessed at the provided Vercel URL.
+
+Folder Structure
+src/components: Reusable React components such as DoctorCard, BookingForm, AppointmentList, ConfirmModal.
+
+src/pages: Main application logic and routing.
+
+src/types.ts: Type definitions for doctors and appointments.
+
+index.tsx: Main entry point for the React application.
+
+Notes
+All appointment-related data is stored in local storage to simulate a backend database.
+
+The design is fully responsive and works well across mobile and desktop devices.
+
+The project is modular and can be easily extended with backend support using Node.js or Express in the future.
+
+Developer
+This project was developed as part of a frontend assignment to demonstrate real-world React and TypeScript usage, as well as UI/UX design practices using Tailwind CSS.
